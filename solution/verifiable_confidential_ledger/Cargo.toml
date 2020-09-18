@@ -11,7 +11,7 @@ colored = "1.8"
 curve25519-dalek = { version = "1", features = ["serde"] }
 wedpr_crypto = { path = "../../crypto/" }
 wedpr_macros = { path = "../../common/macros/" }
-wedpr_protos = { path = "../../common/protos/" }
+wedpr_protos = { path = "../../protos/" }
 wedpr_utils = { path = "../../common/utils" }
 
 [dev-dependencies]
