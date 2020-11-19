@@ -20,3 +20,4 @@ criterion = "0.2"
 [[bench]]
 name = "vcl"
 harness = false
+
